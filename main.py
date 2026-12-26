@@ -1,12 +1,17 @@
 """The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes.
 
 One line, at most 160 characters, written to entry.txt.
-Drafted for this contest, then reviewed and rewritten with a second
-model's feedback before this final version was kept.
+Specific cat, specific threat, sent to whoever is waiting.
 """
 import os
 
-TEXT = 'Sorry I\'m late — my 14-pound tabby loafed on both sneakers and made eye contact that clearly said, "Touch the laces and I\'ll pee in your router."'
+# The router threat replaced an abstract warranty joke; the
+# 14-pound tabby loafing on both sneakers is the picture.
+TEXT = (
+    "Sorry I'm late \u2014 my 14-pound tabby loafed on both "
+    "sneakers and made eye contact that clearly said, \"Touch "
+    "the laces and I'll pee in your router.\""
+)
 
 
 def main():
