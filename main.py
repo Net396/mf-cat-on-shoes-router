@@ -6,7 +6,8 @@ Specific cat, specific threat, sent to whoever is waiting.
 import os
 
 # The router threat replaced an abstract warranty joke; the
-# 14-pound tabby loafing on both sneakers is the picture.
+# 14-pound tabby loafing on both sneakers is the picture, and
+# the eye contact sells that moving him is not an option.
 TEXT = (
     "Sorry I'm late \u2014 my 14-pound tabby loafed on both "
     "sneakers and made eye contact that clearly said, \"Touch "
