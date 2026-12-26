@@ -8,6 +8,7 @@ import os
 # The router threat replaced an abstract warranty joke; the
 # 14-pound tabby loafing on both sneakers is the picture, and
 # the eye contact sells that moving him is not an option.
+# Written as the message you would actually send your boss.
 TEXT = (
     "Sorry I'm late \u2014 my 14-pound tabby loafed on both "
     "sneakers and made eye contact that clearly said, \"Touch "
